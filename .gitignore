@@ -1,0 +1,33 @@
+# Local OMX/runtime state
+.omx/
+
+# Apple Boot Camp driver and extracted calibration/source artifacts
+AppleCamera64.exe
+AppleCamera.sys
+*_01XX.dat
+
+# Installer logs
+facetimehd-install-*.log
+*.log
+
+# Temporary/build outputs
+facetimehd-install*/
+facetimehd/
+facetimehd-firmware/
+build/
+dist/
+*.o
+*.ko
+*.ko.zst
+*.mod
+*.mod.c
+*.cmd
+Module.symvers
+modules.order
+
+# Editor/OS files
+.DS_Store
+Thumbs.db
+*~
+*.swp
+*.swo
